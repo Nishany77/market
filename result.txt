@@ -1,0 +1,32 @@
+2026-05-27 12:59:14,278 orchestrator: Stage 1: market / sectors / news / macro (parallel)
+2026-05-27 12:59:14,301 orchestrator: Stage 2: options chain
+2026-05-27 12:59:14,301 orchestrator: Stage 3: risk analysis
+2026-05-27 12:59:14,302 orchestrator: Stage 4: commentary generation
+
+========================================================================
+Nifty firms up 0.56% at midday; Nifty Bank leads, Nifty Pharma drags
+bias=bullish  confidence=1.0  vix=14.89  breadth=1.58
+========================================================================
+
+[EN]
+Markets are trading with a positive bias at midday. The Nifty 50 is at 24981.1 (+0.56%), with India VIX at 14.89 and breadth at 1.58:1. Nifty Bank (+1.6%) and Nifty IT are leading the gains, while Nifty Pharma (-2.33%) remains under pressure. US futures +0.60%, Brent at $79.8, USDINR 83.07 — a bullish external setup. PCR at 1.01 — balanced positioning with no strong directional bet. Strong support near 24800 and a ceiling around 25050. On the news front, sentiment reads bullish with focus on 'Auto stocks gain on strong monthly dispatch numbers'. Net-net, the tape leans bullish; a decisive break of 25050 or 24800 should set the afternoon direction.
+Traceback (most recent call last):
+  File "C:\Users\nishant\Downloads\agentic-market\agentic-market\scripts\run_once.py", line 52, in <module>
+    asyncio.run(main(args.publish))
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\nishant\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 204, in run
+    return runner.run(main)
+           ~~~~~~~~~~^^^^^^
+  File "C:\Users\nishant\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\runners.py", line 127, in run
+    return self._loop.run_until_complete(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "C:\Users\nishant\AppData\Local\Python\pythoncore-3.14-64\Lib\asyncio\base_events.py", line 719, in run_until_complete
+    return future.result()
+           ~~~~~~~~~~~~~^^
+  File "C:\Users\nishant\Downloads\agentic-market\agentic-market\scripts\run_once.py", line 36, in main
+    print("\n[HI]\n" + c.body_hi)
+    ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\nishant\AppData\Local\Python\pythoncore-3.14-64\Lib\encodings\cp1252.py", line 19, in encode
+    return codecs.charmap_encode(input,self.errors,encoding_table)[0]
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+UnicodeEncodeError: 'charmap' codec can't encode characters in position 8-12: character maps to <undefined>

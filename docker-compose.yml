@@ -1,0 +1,37 @@
+version: "3.9"
+
+# Production-style stack: API+scheduler, PostgreSQL, Redis.
+# For a quick local demo you do NOT need this — see README "Quickstart".
+
+services:
+  api:
+    build: .
+    env_file: backend/.env
+    environment:
+      DATABASE_URL: postgresql+asyncpg://market:market@db:5432/market
+      REDIS_URL: redis://redis:6379/0
+      DATA_PROVIDER: yfinance
+    ports:
+      - "8000:8000"
+    depends_on:
+      - db
+      - redis
+
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: market
+      POSTGRES_PASSWORD: market
+      POSTGRES_DB: market
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+
+volumes:
+  pgdata:
